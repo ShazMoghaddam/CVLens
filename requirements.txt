@@ -19,7 +19,7 @@ numpy==2.4.1
 packaging==25.0
 pdfminer.six==20251230
 pdfplumber==0.11.9
-pillow==12.1.0
+pillow==13.0.0
 preshed==3.0.12
 pycparser==2.23
 pydantic==2.12.5
