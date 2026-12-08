@@ -5,3 +5,11 @@ __pycache__/
 .DS_Store
 data/*.pdf
 data/*.docx
+
+# Build and test artefacts
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
